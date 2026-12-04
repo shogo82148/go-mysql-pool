@@ -2,6 +2,6 @@ module github.com/shogo82148/go-mysql-pool
 
 go 1.25.0
 
-require github.com/go-sql-driver/mysql v1.10.2
+require github.com/go-sql-driver/mysql v1.11.0
 
 require filippo.io/edwards25519 v1.2.0 // indirect
