@@ -11,9 +11,9 @@ jobs:
       fail-fast: false
       matrix:
         go:
+          - "1.27"
           - "1.26"
           - "1.25"
-          - "1.24"
         mysql:
           - "26.7" # latest
           - "9.7" # LTS
