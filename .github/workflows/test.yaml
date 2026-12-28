@@ -42,7 +42,7 @@ jobs:
           MYSQLPOOL_PORT: 3306
 
       - name: Send coverage to codecov.io
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           env_vars: GO
